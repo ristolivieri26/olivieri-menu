@@ -29,6 +29,13 @@
       "price": "€ 6,00",
       "allergens": [],
       "frozen": false
+    },
+    {
+      "name": "Polenta",
+      "nameEn": "Polenta",
+      "price": "€ 4,00",
+      "allergens": [],
+      "frozen": false
     }
   ]
 }

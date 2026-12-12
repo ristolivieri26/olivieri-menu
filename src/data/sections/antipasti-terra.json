@@ -47,6 +47,18 @@
         10
       ],
       "frozen": false
+    },
+    {
+      "name": "Sformatino di Cavolfiore",
+      "nameEn": "Cauliflower flan on taleggio fondue with black truffle shavings",
+      "price": "€ 20,00",
+      "allergens": [
+        4,
+        5,
+        10
+      ],
+      "frozen": false,
+      "description": "Su fonduta di taleggio con scaglie di tartufo nero"
     }
   ]
 }

@@ -81,6 +81,19 @@
         12
       ],
       "frozen": false
+    },
+    {
+      "name": "Matuffi al Ragù di Mare con Polentina",
+      "nameEn": "Matuffi: soft polenta layered with seafood ragù",
+      "price": "€ 13,00",
+      "allergens": [
+        6,
+        7,
+        8,
+        12,
+        14
+      ],
+      "frozen": false
     }
   ]
 }
