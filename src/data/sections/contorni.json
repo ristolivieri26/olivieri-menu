@@ -18,12 +18,14 @@
       "name": "Patate Fritte",
       "nameEn": "French fried potatoes",
       "price": "€ 6,00",
-      "allergens": [10],
+      "allergens": [
+        10
+      ],
       "frozen": true
     },
     {
-      "name": "Verdure Grigliate",
-      "nameEn": "Grilled vegetables",
+      "name": "Verdure di Stagione",
+      "nameEn": "Seasonal vegetables",
       "price": "€ 6,00",
       "allergens": [],
       "frozen": false

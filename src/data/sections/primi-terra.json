@@ -4,29 +4,56 @@
       "name": "Pennette al Pomodoro e Basilico",
       "nameEn": "Pasta with tomato and basil",
       "price": "€ 9,00",
-      "allergens": [10, 12],
+      "allergens": [
+        10,
+        12
+      ],
       "frozen": false
     },
     {
       "name": "Tortelli al Ragù",
       "nameEn": "Tortelli with Bolognese sauce",
       "price": "€ 13,00",
-      "allergens": [1, 4, 10, 12],
+      "allergens": [
+        1,
+        4,
+        10,
+        12
+      ],
       "frozen": false
     },
     {
       "name": "Lasagne alla Bolognese",
       "nameEn": "Lasagna",
       "price": "€ 13,00",
-      "allergens": [1, 4, 5, 10, 12],
+      "allergens": [
+        1,
+        4,
+        5,
+        10,
+        12
+      ],
       "frozen": false
     },
     {
-      "name": "Ravioli di Burrata, Pomodoro Fresco e Basilico",
-      "nameEn": "Burrata, tomato and basil ravioli",
+      "name": "Carbonara di Terra",
+      "nameEn": "Classic carbonara",
       "price": "€ 15,00",
-      "allergens": [4, 5, 10, 12],
-      "frozen": true
+      "allergens": [
+        4,
+        5,
+        10
+      ],
+      "frozen": false
+    },
+    {
+      "name": "Matuffi al Ragù di Carne con Polentina",
+      "nameEn": "Matuffi: soft polenta layered with meat ragù",
+      "price": "€ 13,00",
+      "allergens": [
+        12
+      ],
+      "frozen": false
     }
   ]
 }

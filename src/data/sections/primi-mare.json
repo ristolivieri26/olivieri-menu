@@ -20,7 +20,7 @@
         7,
         10
       ],
-      "frozen": true
+      "frozen": false
     },
     {
       "name": "Risotto del Pescatore",
@@ -35,8 +35,8 @@
       "frozen": true
     },
     {
-      "name": "Gnocchetti agli Scampi",
-      "nameEn": "Gnocchi with scampi sauce",
+      "name": "Pennette Scampi e Burrata",
+      "nameEn": "Pennette with scampi and burrata",
       "price": "€ 16,00",
       "allergens": [
         4,
@@ -61,19 +61,26 @@
       "frozen": true
     },
     {
-      "name": "Mezzo Pacchero alla Trabaccolara",
-      "nameEn": "Pacchero with squid, prawns, red mullet and mussels",
-      "price": "€ 16,00",
+      "name": "Tagliatelle al Nero di Seppia su Calamaretti",
+      "nameEn": "Squid ink tagliatelle with baby squid",
+      "price": "€ 18,00",
+      "allergens": [
+        6,
+        8
+      ],
+      "frozen": false
+    },
+    {
+      "name": "Risotto al Gambero Rosa",
+      "nameEn": "Pink shrimp risotto",
+      "price": "€ 18,00",
       "allergens": [
         4,
         6,
-        7,
         8,
-        10,
-        12,
-        14
+        12
       ],
-      "frozen": true
+      "frozen": false
     }
   ]
 }

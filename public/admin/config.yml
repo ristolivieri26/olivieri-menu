@@ -12,6 +12,42 @@ collections:
     label: "Menù"
     files:
 
+      - name: "insalatone"
+        label: "Insalatone"
+        file: "src/data/sections/insalatone.json"
+        fields:
+          - name: dishes
+            label: Piatti
+            label_singular: Piatto
+            widget: list
+            fields:
+              - { label: Nome, name: name, widget: string }
+              - { label: "Traduzione inglese", name: nameEn, widget: string, required: false }
+              - { label: Prezzo, name: price, widget: string, hint: "es. € 8,00" }
+              - { label: "Surgelato (*)", name: frozen, widget: boolean, default: false }
+              - { label: Descrizione, name: description, widget: string, required: false }
+              - name: allergens
+                label: Allergeni
+                widget: select
+                multiple: true
+                required: false
+                default: []
+                options:
+                  - { label: "1 — Frutta a guscio", value: 1 }
+                  - { label: "2 — Arachide", value: 2 }
+                  - { label: "3 — Lupino", value: 3 }
+                  - { label: "4 — Latte e derivati", value: 4 }
+                  - { label: "5 — Uova", value: 5 }
+                  - { label: "6 — Pesce", value: 6 }
+                  - { label: "7 — Molluschi", value: 7 }
+                  - { label: "8 — Crostacei", value: 8 }
+                  - { label: "9 — Soia", value: 9 }
+                  - { label: "10 — Glutine", value: 10 }
+                  - { label: "11 — Sesamo", value: 11 }
+                  - { label: "12 — Sedano", value: 12 }
+                  - { label: "13 — Senape", value: 13 }
+                  - { label: "14 — Anidride solforosa", value: 14 }
+
       - name: "antipasti-terra"
         label: "Antipasti di Terra"
         file: "src/data/sections/antipasti-terra.json"

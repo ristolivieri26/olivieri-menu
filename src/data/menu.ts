@@ -1,3 +1,4 @@
+import insalatoneRaw from './sections/insalatone.json'
 import antipastiTerraRaw from './sections/antipasti-terra.json'
 import antipastiMareRaw from './sections/antipasti-mare.json'
 import primiTerraRaw from './sections/primi-terra.json'
@@ -64,6 +65,7 @@ export const allergenNames: Record<number, string> = {
 }
 
 export const categories: Category[] = [
+  { id: 'insalatone', label: 'Insalatone', sectionIds: ['insalatone'] },
   { id: 'antipasti', label: 'Antipasti', sectionIds: ['antipasti-terra', 'antipasti-mare'] },
   { id: 'primi', label: 'Primi Piatti', sectionIds: ['primi-terra', 'primi-mare'] },
   { id: 'secondi', label: 'Secondi', sectionIds: ['secondi-terra', 'secondi-mare'] },
@@ -93,6 +95,12 @@ function buildDishes(sectionId: string, raw: { dishes: RawDish[] }): Dish[] {
 }
 
 export const menuSections: MenuSection[] = [
+  {
+    id: 'insalatone',
+    categoryId: 'insalatone',
+    name: 'Insalatone',
+    dishes: buildDishes('insalatone', insalatoneRaw),
+  },
   {
     id: 'antipasti-terra',
     categoryId: 'antipasti',

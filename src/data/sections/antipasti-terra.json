@@ -1,31 +1,51 @@
 {
   "dishes": [
     {
-      "name": "Bruschetta",
-      "nameEn": "Bruschetta",
-      "price": "€ 8,00",
-      "allergens": [10],
+      "name": "Bruschetta ai Pomodorini",
+      "nameEn": "Bruschetta with cherry tomatoes",
+      "price": "€ 6,00",
+      "allergens": [
+        10
+      ],
       "frozen": false
     },
     {
-      "name": "Bresaola, Rucula e Grana",
-      "nameEn": "Bresaola, arugula and grana cheese",
+      "name": "Bruschetta Olio Toscano",
+      "nameEn": "Bruschetta with Tuscan olive oil",
+      "price": "€ 4,00",
+      "allergens": [
+        10
+      ],
+      "frozen": false
+    },
+    {
+      "name": "Tagliere di Salumi e Formaggio",
+      "nameEn": "Cold cuts and cheese board",
       "price": "€ 15,00",
-      "allergens": [4],
+      "allergens": [
+        4,
+        10
+      ],
       "frozen": false
     },
     {
       "name": "Burratina e Prosciutto Crudo",
       "nameEn": "Burrata and raw ham",
       "price": "€ 13,00",
-      "allergens": [4, 10],
+      "allergens": [
+        4,
+        10
+      ],
       "frozen": false
     },
     {
-      "name": "Caprese",
-      "nameEn": "Tomato and mozzarella",
-      "price": "€ 10,00",
-      "allergens": [4],
+      "name": "Panzerotti Stracchino e Crudo",
+      "nameEn": "Panzerotti with stracchino cheese and raw ham",
+      "price": "€ 11,00",
+      "allergens": [
+        4,
+        10
+      ],
       "frozen": false
     }
   ]

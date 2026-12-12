@@ -1,0 +1,37 @@
+{
+  "dishes": [
+    {
+      "name": "Caesar Salad",
+      "nameEn": "Salad, cherry tomatoes, carrots, grilled chicken, croutons and yogurt dressing",
+      "price": "€ 15,00",
+      "allergens": [
+        4,
+        10
+      ],
+      "frozen": false,
+      "description": "Insalata, pomodorini, carote, pollo grigliato, crostini fritti e salsa yogurt"
+    },
+    {
+      "name": "Contadina",
+      "nameEn": "Salad, tomato, tuna, olives, onion, carrots and mozzarella",
+      "price": "€ 12,00",
+      "allergens": [
+        4,
+        6
+      ],
+      "frozen": false,
+      "description": "Insalata, pomodori, tonno, olive, cipolle, carote e mozzarella"
+    },
+    {
+      "name": "Autunnale",
+      "nameEn": "Salad, red radicchio, pecorino cheese, walnuts and balsamic vinegar",
+      "price": "€ 13,00",
+      "allergens": [
+        1,
+        4
+      ],
+      "frozen": false,
+      "description": "Insalata, radicchio rosso, formaggio pecorino, noci e aceto balsamico"
+    }
+  ]
+}

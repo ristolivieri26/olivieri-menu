@@ -4,7 +4,10 @@
       "name": "Cotoletta alla Milanese",
       "nameEn": "Breaded escalope Milanese style",
       "price": "€ 12,00",
-      "allergens": [5, 10],
+      "allergens": [
+        5,
+        10
+      ],
       "frozen": false
     },
     {
@@ -15,11 +18,45 @@
       "frozen": false
     },
     {
+      "name": "Filetto alla Griglia",
+      "nameEn": "Grilled beef fillet",
+      "price": "€ 20,00",
+      "allergens": [
+        4,
+        13
+      ],
+      "frozen": false
+    },
+    {
+      "name": "Filetto alla Francese al Pepe Verde",
+      "nameEn": "Beef fillet with green peppercorn sauce",
+      "price": "€ 22,00",
+      "allergens": [
+        4,
+        13
+      ],
+      "frozen": false
+    },
+    {
+      "name": "Brasato di Guancia al Vino Rosso con Polentina",
+      "nameEn": "Beef cheek braised in red wine with soft polenta",
+      "price": "€ 20,00",
+      "allergens": [
+        12
+      ],
+      "frozen": false
+    },
+    {
       "name": "Hamburger e Patatine",
       "nameEn": "Hamburger with cheddar, tomato, salad and fries",
       "price": "€ 16,00",
-      "allergens": [4, 10, 11],
-      "frozen": false
+      "allergens": [
+        4,
+        10,
+        11
+      ],
+      "frozen": false,
+      "description": "Hamburger con cheddar, pomodoro e insalata"
     }
   ]
 }

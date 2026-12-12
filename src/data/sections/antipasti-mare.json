@@ -45,25 +45,14 @@
       "frozen": true
     },
     {
-      "name": "Polpo Grigliato su Purea di Patate",
-      "nameEn": "Grilled octopus on mashed potatoes",
+      "name": "Polpo Grigliato su Polenta",
+      "nameEn": "Grilled octopus on polenta",
       "price": "€ 16,00",
       "allergens": [
-        4,
         6,
         7
       ],
       "frozen": true
-    },
-    {
-      "name": "Carpaccio di Salmone Affumicato su Quenelle di Philadelphia alle Erbe",
-      "nameEn": "Smoked salmon carpaccio on herbed cream cheese",
-      "price": "€ 15,00",
-      "allergens": [
-        4,
-        6
-      ],
-      "frozen": false
     }
   ]
 }
