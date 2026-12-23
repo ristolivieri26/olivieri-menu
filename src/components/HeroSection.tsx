@@ -36,12 +36,12 @@ export default function HeroSection() {
         <h1 className="font-display text-5xl sm:text-6xl text-sand font-normal leading-none tracking-wide mb-1">
           Da Olivieri
         </h1>
-        <p className="font-body text-xs text-sand-300/70 tracking-[0.2em] uppercase mb-4">
+        <p className="font-body text-xs text-sand-200 tracking-[0.2em] uppercase mb-4">
           Ristorante · Pizzeria · Bar
         </p>
 
         {/* Tagline */}
-        <p className="font-display text-lg sm:text-xl italic text-sand/80 max-w-xs mx-auto leading-relaxed mb-8">
+        <p className="font-display text-lg sm:text-xl italic text-sand-200 max-w-xs mx-auto leading-relaxed mb-8">
           "Dove il mare incontra la terra e la tradizione si fa gusto."
         </p>
 
@@ -59,7 +59,7 @@ export default function HeroSection() {
             href="https://maps.google.com/?q=Viale+Guglielmo+Marconi+62+Viareggio"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 text-sand-300/70 hover:text-sand/90 transition-colors text-xs font-body"
+            className="flex items-center gap-1.5 text-sand-200 hover:text-sand-50 transition-colors text-xs font-body"
           >
             <MapPin className="w-3.5 h-3.5 flex-shrink-0" />
             <span>Viale G. Marconi 62, Viareggio</span>
@@ -67,7 +67,7 @@ export default function HeroSection() {
           <span className="text-sand/20 hidden sm:block">·</span>
           <a
             href="tel:+3905849260"
-            className="flex items-center gap-1.5 text-sand-300/70 hover:text-sand/90 transition-colors text-xs font-body"
+            className="flex items-center gap-1.5 text-sand-200 hover:text-sand-50 transition-colors text-xs font-body"
           >
             <Phone className="w-3.5 h-3.5" />
             <span>0584 49260</span>
@@ -75,7 +75,7 @@ export default function HeroSection() {
         </div>
 
         {/* Coperto notice */}
-        <p className="mt-3 text-[11px] text-sand/30 font-body">
+        <p className="mt-3 text-[11px] text-sand-200 font-body">
           Coperto € 2,00 a persona
         </p>
       </div>

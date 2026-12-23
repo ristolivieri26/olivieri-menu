@@ -15,14 +15,14 @@ export default function Footer() {
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2">
           {Object.entries(allergenNames).map(([num, name]) => (
             <div key={num} className="flex items-center gap-2">
-              <span className="w-5 h-5 rounded-full bg-terra/20 text-terra-light text-[10px] font-semibold flex items-center justify-center flex-shrink-0 font-body">
+              <span className="w-5 h-5 rounded-full bg-terra text-sand-100 text-[11px] font-semibold flex items-center justify-center flex-shrink-0 font-body">
                 {num}
               </span>
               <span className="text-xs text-sand-300 font-body">{name}</span>
             </div>
           ))}
         </div>
-        <p className="mt-4 text-[10px] text-sea-500 font-body leading-relaxed">
+        <p className="mt-4 text-xs text-sand-200 font-body leading-relaxed">
           * I piatti contrassegnati sono preparati con materia prima congelata o surgelata a bordo.
           Il pescato presente nel menù viene sottoposto ad abbattimento termico come da Regolamento CE 853/2004.
           Alcuni piatti possono contenere allergeni — chiedere informazioni al personale.
@@ -33,8 +33,8 @@ export default function Footer() {
       {/* Restaurant info */}
       <div className="px-5 py-6 text-center">
         <p className="font-display text-xl text-sand mb-1">Da Olivieri</p>
-        <p className="font-body text-xs text-sea-500 mb-3">Ristorante · Pizzeria · Bar · Gelateria</p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-xs text-sea-400 font-body">
+        <p className="font-body text-xs text-sand-300 mb-3">Ristorante · Pizzeria · Bar · Gelateria</p>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-xs text-sand-200 font-body">
           <a
             href="https://maps.google.com/?q=Viale+Guglielmo+Marconi+62+Viareggio"
             target="_blank"
@@ -52,11 +52,15 @@ export default function Footer() {
             0584 49260
           </a>
         </div>
-        <p className="mt-4 text-[10px] text-sea-600 font-body">
+        <p className="mt-4 text-xs text-sand-300 font-body">
           Menù Estate 2026 — I prezzi possono variare. Coperto € 2,00 a persona.
         </p>
-        <p className="mt-1 text-[10px] text-sea-700 font-body">
+        <p className="mt-1 text-xs text-sand-300 font-body">
           Utilizziamo analytics anonime e prive di cookie per migliorare il servizio.
+        </p>
+        <p className="mt-5 pt-4 border-t border-sea-700 text-xs text-sand-300 font-body">
+          Brocante S.r.l. · P. IVA 01885450468 ·{' '}
+          <a href="/privacy.html" className="underline underline-offset-4 hover:text-sand">Privacy</a>
         </p>
       </div>
     </footer>

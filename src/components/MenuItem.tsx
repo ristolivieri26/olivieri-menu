@@ -67,7 +67,7 @@ export default function MenuItem({ dish, onClick }: Props) {
         {/* Allergen pills + frozen */}
         <div className="flex items-center gap-1.5 mt-2 flex-wrap">
           {dish.frozen && (
-            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-sky-50 border border-sky-100 text-sky-600 text-[10px] font-body font-medium">
+            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-sky-50 border border-sky-100 text-sky-800 text-[10px] font-body font-medium">
               <Snowflake className="w-2.5 h-2.5" />
               surgelato
             </span>

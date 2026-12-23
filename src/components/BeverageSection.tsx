@@ -19,7 +19,7 @@ export default function BeverageSection() {
                   <div>
                     <p className="font-body text-sm text-sea-900 font-medium">{item.name}</p>
                     {item.nameEn && (
-                      <p className="font-body text-xs text-sea-400 italic">{item.nameEn}</p>
+                      <p className="font-body text-xs text-sea-600 italic">{item.nameEn}</p>
                     )}
                   </div>
                   <span className="font-display text-base text-terra font-semibold whitespace-nowrap flex-shrink-0">

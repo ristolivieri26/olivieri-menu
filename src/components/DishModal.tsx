@@ -45,7 +45,7 @@ export default function DishModal({ dish, onClose }: Props) {
         ) : (
           <div className="aspect-video w-full bg-gradient-to-br from-sand-100 to-sand-200 rounded-t-3xl sm:rounded-t-3xl flex flex-col items-center justify-center gap-2">
             <Camera className="w-10 h-10 text-sand opacity-50" />
-            <span className="text-sm text-sand-500 font-body">Foto in arrivo</span>
+            <span className="text-sm text-sea-600 font-body">Foto in arrivo</span>
           </div>
         )}
 
@@ -108,7 +108,7 @@ export default function DishModal({ dish, onClose }: Props) {
             </div>
           )}
           {dish.allergens.length === 0 && (
-            <p className="text-xs text-sea-400 font-body">
+            <p className="text-xs text-sea-600 font-body">
               Nessun allergene principale dichiarato. Per ulteriori informazioni chiedere al personale.
             </p>
           )}
