@@ -60,6 +60,7 @@ export default function Footer() {
         </p>
         <p className="mt-5 pt-4 border-t border-sea-700 text-xs text-sand-300 font-body">
           Brocante S.r.l. · Sede legale: Viale Guglielmo Marconi 62, 55049 Viareggio (LU) · Registro Imprese Toscana Nord-Ovest, C.F. e P. IVA 01885450468 · REA LU-178992 · Capitale versato € 10.900,00 ·{' '}
+          <a href="mailto:rist.olivieri26@gmail.com" className="underline underline-offset-4 hover:text-sand">rist.olivieri26@gmail.com</a> ·{' '}
           <a href="/privacy.html" className="underline underline-offset-4 hover:text-sand">Privacy</a>
         </p>
       </div>
